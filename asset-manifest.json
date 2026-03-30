@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smartagri/static/css/main.9eb37e2b.css",
+    "main.js": "/smartagri/static/js/main.75a62a69.js",
+    "index.html": "/smartagri/index.html",
+    "main.9eb37e2b.css.map": "/smartagri/static/css/main.9eb37e2b.css.map",
+    "main.75a62a69.js.map": "/smartagri/static/js/main.75a62a69.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9eb37e2b.css",
+    "static/js/main.75a62a69.js"
+  ]
+}
